@@ -31,9 +31,11 @@ It is designed to run on any Linux server and gives a quick snapshot of CPU, mem
 ## 🚀 How to Run
 
 1. **Clone the repository**
-   
    git clone https://github.com/srikash06/server-performance.git
-   cd server-performance
+2. cd server-performance
+3. chmod 777 -R server-stats.sh
+4. ./server-stats.sh
+
 
 project URL:
 https://roadmap.sh/projects/server-stats
